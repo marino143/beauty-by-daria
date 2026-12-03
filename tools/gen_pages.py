@@ -55,10 +55,10 @@ PAGES = [
         "slug": "lash-lift",
         "card": "lash lift",
         "nav": "Lash & brow lift",
-        "title": "Lash lift i brow lift Sesvete | Bojanje trepavica — Beauty by Daria",
-        "desc": "Lash lift 35 €, brow lift 30 €, brow lift s bojanjem 35 € i bojanje trepavica 6 € u Sesvetama (Soblinec). Podignute trepavice i uredne obrve bez ekstenzija.",
-        "h1": "Lash lift i brow lift <em>u Sesvetama</em>",
-        "lead": "Podignute, izražene trepavice i uredne obrve bez ekstenzija — lash lift, brow lift i bojanje u studiju u Soblincu.",
+        "title": "Lash lift Sesvete 35 € | Brow lift i bojanje trepavica — Beauty by Daria",
+        "desc": "Lash lift u Sesvetama (Soblinec) za 35 €, bojanje trepavica 6 €, brow lift 30 €. Podignute, duže trepavice bez ekstenzija. Cijene, trajanje i njega, rezerviraj online.",
+        "h1": "Lash lift <em>u Sesvetama</em>",
+        "lead": "Lash lift Sesvete: podignute, izražene trepavice bez ekstenzija, uz brow lift i bojanje, u studiju u Soblincu, nekoliko minuta od centra Sesveta.",
         "groups": ["Lash &amp; Brow lift"],
         "body": [
             ("Lash lift", [
@@ -70,21 +70,27 @@ PAGES = [
             ("Za koga je", [
                 "Za sve koje žele prirodan, a izražen izgled bez održavanja kakvo traže ekstenzije. Prije tretmana kratko porazgovaramo o tvojim trepavicama i obrvama i o tome što želiš postići.",
             ]),
+            ("Njega nakon lash lifta", [
+                "Prva 24 sata trepavice ne smočiti, ne trljati oči i ne koristiti maskaru, saunu ni paru. Nakon toga trepavice ne trebaju posebnu njegu, a uvijač više nije potreban.",
+            ]),
         ],
         "faq": [
             ("Koliko košta lash lift?", "Lash lift je 35 €, bojanje trepavica 6 €, brow lift 30 €, a brow lift s bojanjem obrva 35 €."),
             ("Koja je razlika između lash lifta i ekstenzija?", "Lash lift uvija tvoje prirodne trepavice i ne dodaje nove. Ekstenzije se lijepe na prirodne trepavice i daju dužinu i gustoću."),
+            ("Koliko traje lash lift?", "Rezultat obično traje 6 do 8 tjedana, dok se prirodne trepavice ne izmijene. Sam tretman traje oko sat vremena."),
+            ("Kako njegovati trepavice nakon lash lifta?", "Prva 24 sata ne smoči trepavice, ne trljaj oči i ne koristi maskaru. Nakon toga nema posebnih pravila."),
             ("Mogu li spojiti lash lift i brow lift?", "Da, oba tretmana mogu se napraviti u istom terminu. Rezerviraj obje usluge na Bukeru."),
+            ("Gdje se nalazi salon?", "Beauty by Daria je na adresi Obrež 20 u Soblincu, nekoliko minuta od centra Sesveta, a uz salon je parking."),
         ],
     },
     {
         "slug": "obrve",
         "nav": "Laminacija i oblikovanje obrva",
         "card": "laminacija obrva",
-        "title": "Laminacija obrva Sesvete | Brow lift, bojanje, threading — Beauty by Daria",
-        "desc": "Laminacija obrva (brow lift) 30 €, s bojanjem 35 €, threading obrva 8 € u Sesvetama (Soblinec). Gušće, uredne obrve u obliku koji ti pristaje. Rezerviraj online.",
-        "h1": "Laminacija i oblikovanje obrva <em>u Sesvetama</em>",
-        "lead": "Laminacija obrva (brow lift), bojanje i oblikovanje koncem u studiju u Soblincu, nekoliko minuta od centra Sesveta.",
+        "title": "Laminacija obrva Sesvete 30 € | Brow lift i bojanje — Beauty by Daria",
+        "desc": "Laminacija obrva u Sesvetama (Soblinec) za 30 €, s bojanjem 35 €, threading 8 €. Gušće, uredne obrve u obliku koji ti pristaje. Cijene, trajanje i njega, rezerviraj online.",
+        "h1": "Laminacija obrva <em>u Sesvetama</em>",
+        "lead": "Laminacija obrva Sesvete: brow lift, bojanje i oblikovanje koncem u studiju u Soblincu, nekoliko minuta od centra Sesveta.",
         "groups": [("Lash &amp; Brow lift", ["Brow lift", "Brow lift + bojanje obrva bojom"]), ("Threading", ["Threading obrva"])],
         "body": [
             ("Laminacija obrva (brow lift)", [
@@ -94,12 +100,17 @@ PAGES = [
             ("Oblikovanje koncem (threading)", [
                 "Threading je oblikovanje obrva koncem, bez voska. Precizan je i za fine dlačice, a dobro dođe i kao završni korak nakon laminacije.",
             ]),
+            ("Njega nakon laminacije", [
+                "Prva 24 sata obrve ne smočiti, ne šminkati i ne trljati. Nakon toga ih ujutro samo počešljaj četkicom, a hranjivo ulje ili serum za obrve pomaže da dlačice ostanu mekane.",
+            ]),
             ("Trajni rezultat", [
                 "Ako želiš obrve koje izgledaju uređeno bez svakodnevne šminke, pogledaj i <a href=\"/puder-obrve/\">puder obrve</a>, tehniku trajne šminke.",
             ]),
         ],
         "faq": [
             ("Koliko košta laminacija obrva?", "Laminacija obrva (brow lift) je 30 €, a laminacija s bojanjem obrva bojom 35 €. Threading obrva je 8 €."),
+            ("Koliko traje laminacija obrva?", "Rezultat obično traje 4 do 6 tjedana, ovisno o rastu dlačica i njezi. Sam tretman traje oko 45 minuta do sat vremena."),
+            ("Kako njegovati obrve nakon laminacije?", "Prva 24 sata ne smoči obrve, ne šminkaj ih i ne trljaj. Nakon toga ih svako jutro počešljaj četkicom."),
             ("Koja je razlika između laminacije i puder obrva?", "Laminacija oblikuje tvoje prirodne dlačice i ne dira kožu. Puder obrve su trajna šminka koja popunjava obrve pigmentom."),
             ("Mogu li uz laminaciju obrva napraviti i lash lift?", "Da, oba tretmana mogu se napraviti u istom terminu. Rezerviraj obje usluge na Bukeru."),
             ("Kako rezervirati termin?", "Termin rezerviraš online preko Bukera, gdje vidiš sve slobodne termine."),
@@ -109,8 +120,8 @@ PAGES = [
         "slug": "puder-obrve",
         "card": "puder obrve",
         "nav": "Puder obrve i permanent make up",
-        "title": "Puder obrve i permanent make up Sesvete | Trajna šminka — Beauty by Daria",
-        "desc": "Puder obrve 150 €, permanent lips 200 €, korekcije 100 € — trajna šminka u Sesvetama (Soblinec). Oblik prilagođen tvom licu i prirodnim obrvama.",
+        "title": "Puder obrve Sesvete od 150 € | Trajna šminka obrva — Beauty by Daria",
+        "desc": "Puder obrve u Sesvetama (Soblinec) za 150 €, korekcija 100 €. Mekan, sjenčani izgled, oblik i nijansa prilagođeni tvom licu. Pogledaj cijene i rezerviraj online.",
         "h1": "Puder obrve i permanent make up <em>u Sesvetama</em>",
         "lead": "Trajna šminka obrva i usana u studiju u Soblincu: oblik i nijansa prilagođeni tvom licu i prirodnim obrvama.",
         "groups": ["Permanent make up"],
@@ -135,14 +146,25 @@ PAGES = [
         "slug": "depilacija",
         "card": "depilacija voskom",
         "nav": "Depilacija i threading",
-        "title": "Depilacija voskom Sesvete | Brazilska, noge, threading — Beauty by Daria",
-        "desc": "Depilacija toplim voskom u Sesvetama (Soblinec): brazilska 16 €, cijele noge 21 €, pazuh 9 €, nadusnica 7 €. Threading obrva 8 €. Rezerviraj online.",
+        "title": "Depilacija voskom Sesvete | Brazilska 16 €, noge 21 € — Beauty by Daria",
+        "desc": "Depilacija voskom u Sesvetama (Soblinec): brazilska 16 €, bikini 10 €, cijele noge 21 €, pazuh 9 €, nadusnica 7 €. Sve zone i cijene, priprema i njega. Rezerviraj online.",
         "h1": "Depilacija voskom i threading <em>u Sesvetama</em>",
         "lead": "Profesionalna depilacija toplim voskom i threading lica u studiju u Soblincu — brzo, uredno i s njegom kože.",
         "groups": ["Depilacija", "Threading"],
         "body": [
             ("Depilacija toplim voskom", [
-                "Depilacija se radi toplim voskom, a uz vosak se po potrebi koristi i pinceta za fine dlačice. Radim depilaciju lica, ruku, pazuha, bikini i brazilsku depilaciju te depilaciju nogu.",
+                "Depilacija se radi toplim voskom, a uz vosak se po potrebi koristi i pinceta za fine dlačice. Vosak se bira prema zoni i osjetljivosti kože, pa je postupak brz i što ugodniji, a koža ostaje glatka nekoliko tjedana.",
+            ]),
+            ("Zone i cijene", [
+                "<strong>Lice:</strong> nadusnica 7&nbsp;€, brada 6&nbsp;€. <strong>Ruke i pazuh:</strong> pazuh 9&nbsp;€, pola ruke 10&nbsp;€, cijele ruke 13&nbsp;€. <strong>Bikini zona:</strong> bikini 10&nbsp;€, brazilska depilacija 16&nbsp;€. <strong>Noge:</strong> potkoljenice 13&nbsp;€, nadkoljenice 14&nbsp;€, cijele noge 21&nbsp;€.",
+                "Zone se mogu kombinirati u istom terminu, npr. cijele noge, pazuh i brazilska. Sve cijene s baznim cijenama su u cjeniku ispod.",
+            ]),
+            ("Brazilska depilacija", [
+                "Brazilska depilacija uklanja dlačice s cijele intimne zone, a bikini depilacija samo uz rub donjeg rublja. Radi se diskretno i pažljivo, toplim voskom prilagođenim osjetljivoj koži.",
+            ]),
+            ("Priprema i njega", [
+                "Dlačice trebaju biti duge nekoliko milimetara, pa se nekoliko dana prije termina ne brij. Dan prije možeš napraviti lagani piling, a na dan depilacije ne nanosi kremu ni ulje na kožu.",
+                "Prvih 24 sata nakon depilacije izbjegavaj saunu, solarij, jako sunce i uske odjevne predmete. Redoviti piling nekoliko dana kasnije sprječava urastanje dlačica.",
             ]),
             ("Threading", [
                 "Threading je uklanjanje dlačica koncem, bez voska. Precizan je za oblikovanje obrva te za nadusnicu i bradu.",
@@ -150,6 +172,8 @@ PAGES = [
         ],
         "faq": [
             ("Koliko košta brazilska depilacija?", "Brazilska depilacija je 16 €, bikini 10 €, cijele noge 21 €, a pazuh 9 €. Sve cijene su u cjeniku ispod."),
+            ("Koliko traje glatka koža nakon depilacije voskom?", "Obično 3 do 5 tjedana, jer vosak uklanja dlačicu s korijenom. Uz redovitu depilaciju dlačice s vremenom postaju tanje i rjeđe."),
+            ("Boli li depilacija voskom?", "Kratko peckanje je normalno, najviše kod prve depilacije i u bikini zoni. Topli vosak otvara pore, pa je postupak ugodniji nego s hladnim trakicama."),
             ("Kolika trebaju biti dlačice za depilaciju voskom?", "Vosak najbolje hvata dlačice od nekoliko milimetara, pa je najbolje ne brijati se nekoliko dana prije termina."),
             ("Što je threading?", "Threading je uklanjanje dlačica koncem. Koristi se za obrve, nadusnicu i bradu."),
         ],
