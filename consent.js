@@ -36,6 +36,21 @@
     });
   }
 
+  function revoke() {
+    show(false);
+    if (loaded) window['ga-disable-' + GA_ID] = true;
+    clearGoogleCookies();
+    if (loaded) location.reload(); // drop the already running Google script
+  }
+
+  // Keep other open tabs in step with the choice (key is null when storage is cleared)
+  window.addEventListener('storage', function (e) {
+    if (e.key !== KEY && e.key !== null) return;
+    var now = read();
+    if (now === 'granted') { show(false); loadAnalytics(); }
+    else if (now === 'denied' || loaded) revoke();
+  });
+
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
@@ -50,10 +65,7 @@
       loadAnalytics();
     } else if (t.closest('#cc-reject')) {
       save('denied');
-      show(false);
-      if (loaded) window['ga-disable-' + GA_ID] = true;
-      clearGoogleCookies();
-      if (loaded) location.reload(); // drop the already running Google script
+      revoke();
     } else if (loaded) {
       var link = t.closest('a[href*="buker.hr"]');
       if (link) window.gtag('event', 'click_buker', { event_category: 'engagement', event_label: link.href });
