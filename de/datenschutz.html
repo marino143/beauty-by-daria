@@ -10,32 +10,7 @@
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="stylesheet" href="../style.css?v=20261118">
 
-<!-- Google Consent Mode v2 -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'denied',
-    'wait_for_update': 500
-  });
-  var c = localStorage.getItem('cc_consent');
-  if (c === 'granted') {
-    gtag('consent', 'update', {
-      'ad_storage': 'granted',
-      'ad_user_data': 'granted',
-      'ad_personalization': 'granted',
-      'analytics_storage': 'granted'
-    });
-  }
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LCLEKQPGMX"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-LCLEKQPGMX');
-</script>
+<script src="/consent.js?v=20261225" defer></script>
 </head>
 <body>
 
@@ -85,7 +60,7 @@
     <h2 style="font-family:var(--serif);font-size:28px;margin:40px 0 16px">3. Rechtsgrundlage und Zweck</h2>
     <p style="margin-bottom:16px">Wir verarbeiten Daten auf Grundlage von:</p>
     <ul style="margin:0 0 24px 24px;line-height:1.8">
-      <li><strong>Ihrer Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO) — für Analyse (Google Analytics) und Marketing-Cookies (Google Ads). Sie können die Einwilligung über das Cookie-Banner erteilen oder ablehnen und jederzeit durch Löschen des Browser-Speichers widerrufen.</li>
+      <li><strong>Ihrer Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO) — für Analyse (Google Analytics) und Marketing-Cookies (Google Ads). Sie können die Einwilligung über das Cookie-Banner erteilen oder ablehnen und jederzeit über „Cookie-Einstellungen“ am Seitenende widerrufen. Google Analytics wird erst nach Ihrer Einwilligung geladen.</li>
       <li><strong>Berechtigtem Interesse</strong> (Art. 6 Abs. 1 lit. f DSGVO) — für technisch notwendige Cookies, die für den Betrieb der Website erforderlich sind.</li>
     </ul>
     <p style="margin-bottom:32px">Zweck: Messung der Website-Performance, Inhaltsoptimierung, Messung von Google-Ads-Kampagnen sowie Verbesserung der Nutzererfahrung.</p>
@@ -105,7 +80,7 @@
     <ul style="margin:0 0 32px 24px;line-height:1.8">
       <li><strong>Analyse-Cookies</strong> (GA4): bis zu 2 Monate (Standard).</li>
       <li><strong>Marketing-Cookies</strong> (Google Ads): bis zu 90 Tage.</li>
-      <li><strong>Cookie-Einwilligung</strong> (Local Storage): bis zur manuellen Löschung.</li>
+      <li><strong>Cookie-Einwilligung</strong> (Local Storage): bis Sie sie in den „Cookie-Einstellungen“ ändern oder die Browserdaten löschen.</li>
     </ul>
 
     <h2 style="font-family:var(--serif);font-size:28px;margin:40px 0 16px">7. Ihre Rechte</h2>
@@ -129,7 +104,7 @@
       <li><strong>Analyse</strong> — Google Analytics 4 (`_ga`, `_ga_*`). Nur mit Ihrer Einwilligung.</li>
       <li><strong>Marketing</strong> — Google Ads (`_gcl_au`, `IDE`). Nur mit Ihrer Einwilligung.</li>
     </ul>
-    <p style="margin-bottom:32px">Sie können Ihre Auswahl jederzeit ändern, indem Sie den Eintrag <code>cc_consent</code> im Local Storage Ihres Browsers oder Cookies in den Browser-Einstellungen löschen.</p>
+    <p style="margin-bottom:32px">Sie können Ihre Auswahl jederzeit ändern: <a href="#" role="button" data-cc-open style="text-decoration:underline">Cookie-Einstellungen öffnen</a>. Bei einem Widerruf löschen wir die Google-Analytics-Cookies und laden den Dienst nicht mehr.</p>
 
     <h2 style="font-family:var(--serif);font-size:28px;margin:40px 0 16px">9. Änderungen</h2>
     <p style="margin-bottom:48px">Wir behalten uns vor, diese Erklärung zu ändern. Änderungen werden auf dieser Seite mit aktualisiertem Datum veröffentlicht.</p>
@@ -141,10 +116,23 @@
   <div class="container footer-inner">
     <div class="footer-meta">
       <p>© <span id="year"></span> <a href="https://codigit.hr" target="_blank" rel="noopener">Co Digit</a>. Alle Rechte vorbehalten.</p>
-      <p class="footer-legal"><a href="/de/datenschutz.html">Datenschutz</a><a href="https://daria-lash.com/de/">daria-lash.com</a></p>
+      <p class="footer-legal"><a href="/de/datenschutz.html">Datenschutz</a><a href="#" role="button" data-cc-open>Cookie-Einstellungen</a><a href="https://daria-lash.com/de/">daria-lash.com</a></p>
     </div>
   </div>
 </footer>
+
+<!-- Cookie consent banner -->
+<div id="cc-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#241a16;color:#f4ece2;padding:20px 24px;z-index:1000;box-shadow:0 -4px 24px rgba(0,0,0,.2);font-size:14px;line-height:1.5">
+  <div style="max-width:1140px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between">
+    <p style="flex:1;min-width:260px;margin:0">
+      Wir verwenden Cookies für Analyse und Anzeigenmessung. Sie können alle oder nur die notwendigen akzeptieren. Details in unserer <a href="/de/datenschutz.html" style="color:#b48a6e;text-decoration:underline">Datenschutzerklärung</a>.
+    </p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="cc-reject" style="padding:10px 20px;border:1px solid #6b5d55;background:transparent;color:#f4ece2;font-family:inherit;font-size:12px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:2px">Ablehnen</button>
+      <button id="cc-accept" style="padding:10px 20px;border:none;background:#b48a6e;color:#fff;font-family:inherit;font-size:12px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:2px">Alle akzeptieren</button>
+    </div>
+  </div>
+</div>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();

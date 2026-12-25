@@ -20,45 +20,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-500-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=20261121">
+<link rel="stylesheet" href="/style.css?v=20261225">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Service", "name": "Puder obrve i permanent make up u Sesvetama", "url": "https://daria-lash.com/puder-obrve/", "areaServed": ["Sesvete", "Zagreb"], "provider": {"@type": "BeautySalon", "name": "Beauty by Daria", "url": "https://daria-lash.com/", "address": {"@type": "PostalAddress", "streetAddress": "Obrež 20", "postalCode": "10360", "addressLocality": "Sesvete-Soblinec", "addressCountry": "HR"}}, "offers": [{"@type": "Offer", "name": "Puder obrve", "price": "150", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Korekcija nakon 12 mj", "price": "100", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Permanent lips", "price": "200", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Korekcija usana", "price": "100", "priceCurrency": "EUR"}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beauty by Daria", "item": "https://daria-lash.com/"}, {"@type": "ListItem", "position": 2, "name": "Puder obrve i permanent make up", "item": "https://daria-lash.com/puder-obrve/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Koliko koštaju puder obrve?", "acceptedAnswer": {"@type": "Answer", "text": "Puder obrve su 150 €, a korekcija nakon 12 mjeseci 100 €. Permanent lips su 200 €, a korekcija usana 100 €."}}, {"@type": "Question", "name": "Hoće li obrve izgledati prirodno?", "acceptedAnswer": {"@type": "Answer", "text": "Oblik i nijansa biraju se prema tvom licu i prirodnim obrvama, tako da rezultat bude prilagođen tebi."}}, {"@type": "Question", "name": "Kako rezervirati?", "acceptedAnswer": {"@type": "Answer", "text": "Termin rezerviraš online preko Bukera, u kategoriji Trajna šminka."}}]}]</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'denied',
-    'wait_for_update': 500
-  });
-  try {
-    if (localStorage.getItem('cc_consent') === 'granted') {
-      gtag('consent', 'update', {
-        'ad_storage': 'granted',
-        'ad_user_data': 'granted',
-        'ad_personalization': 'granted',
-        'analytics_storage': 'granted'
-      });
-    }
-  } catch(e) {}
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LCLEKQPGMX"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-LCLEKQPGMX');
-
-  document.addEventListener('click', function(e) {
-    var link = e.target.closest('a[href*="buker.hr"]');
-    if (link && typeof gtag === 'function') {
-      gtag('event', 'click_buker', {
-        event_category: 'engagement',
-        event_label: link.href
-      });
-    }
-  }, true);
-</script>
+<script src="/consent.js?v=20261225" defer></script>
 </head>
 <body>
 
@@ -187,7 +151,7 @@
     </nav>
     <div class="footer-meta">
       <p>© <span id="year"></span> <a href="https://codigit.hr" target="_blank" rel="noopener">Co Digit</a>. Sva prava pridržana.</p>
-      <p class="footer-legal"><a href="/privatnost.html">Politika privatnosti</a><a href="https://daria-lash.com">daria-lash.com</a></p>
+      <p class="footer-legal"><a href="/privatnost.html">Politika privatnosti</a><a href="#" role="button" data-cc-open>Postavke kolačića</a><a href="https://daria-lash.com">daria-lash.com</a></p>
     </div>
   </div>
 </footer>
@@ -220,35 +184,12 @@
   }, { passive: true });
 
   // Smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
+  document.querySelectorAll('a[href^="#"]:not([data-cc-open])').forEach(a => {
     a.addEventListener('click', e => {
       const t = document.querySelector(a.getAttribute('href'));
       if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth', block:'start'}); }
     });
   });
-
-  // Cookie consent banner
-  (function(){
-    var banner = document.getElementById('cc-banner');
-    if (!banner) return;
-    try {
-      if (!localStorage.getItem('cc_consent')) banner.style.display = 'block';
-    } catch(e) { banner.style.display = 'block'; }
-    document.getElementById('cc-accept').addEventListener('click', function(){
-      try { localStorage.setItem('cc_consent', 'granted'); } catch(e) {}
-      if (typeof gtag === 'function') {
-        gtag('consent', 'update', {
-          ad_storage: 'granted', ad_user_data: 'granted',
-          ad_personalization: 'granted', analytics_storage: 'granted'
-        });
-      }
-      banner.style.display = 'none';
-    });
-    document.getElementById('cc-reject').addEventListener('click', function(){
-      try { localStorage.setItem('cc_consent', 'denied'); } catch(e) {}
-      banner.style.display = 'none';
-    });
-  })();
 </script>
 </body>
 </html>

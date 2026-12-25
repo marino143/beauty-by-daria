@@ -205,7 +205,7 @@ def offers(items_html):
 def build(index_html, page, groups):
     head = index_html.split("<title>")[0]
     head = head.replace('href="images/', 'href="/images/').replace('href="fonts/', 'href="/fonts/').replace('href="style.css', 'href="/style.css')
-    tracking = re.search(r"(<script>\s*window\.dataLayer.*?</script>\s*<!-- Google tag.*?</script>\s*<script>.*?</script>)", index_html, re.S).group(1)
+    tracking = re.search(r'<script src="/consent\.js[^"]*" defer></script>', index_html).group(0)
     tail = index_html[index_html.index('<footer class="footer">'):]
     url = f"{SITE}/{page['slug']}/"
 
@@ -297,7 +297,7 @@ def build(index_html, page, groups):
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-500-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=20261121">
+<link rel="stylesheet" href="/style.css?v=20261225">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {tracking}
 </head>
